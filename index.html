@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspirasi & Mahakarya: Evolusi Artificial Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+/* ==========================================================================
+   1. CORE DESIGN MATRIX (Anti-Tantrum Symmetry & Fluid Mechanics)
+   ========================================================================== */
+:root {
+    --bg-deep: #030712;
+    --primary-glow: #4f46e5;
+    --primary-light: #818cf8;
+    --accent: #f59e0b;
+    --cyan: #06b6d4;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --glass-core: rgba(15, 23, 42, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    user-select: none; 
+    -webkit-tap-highlight-color: transparent; 
+}
+
+body { 
+    background-color: var(--bg-deep); 
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Inter', sans-serif; 
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 1500px;
+}
+
+/* Premium Matrix Background Overlay */
+#neuralCanvas {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 1; pointer-events: none; opacity: 0.4;
+}
+
+/* Ambient Backdrop Glows */
+.ambience-aura {
+    position: fixed; width: 100%; height: 100%; top: 0; left: 0; pointer-events: none; z-index: 2;
+    background: radial-gradient(circle at 10% 10%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 90% 90%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+}
+
+/* ==========================================================================
+   2. HIGH-PRECISION CYBER LOADER
+   ========================================================================== */
+#cyberLoader {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: #010409; z-index: 99999;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.6s;
+}
+.loader-content { width: 320px; text-align: center; }
+.loader-text {
+    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 700;
+    color: var(--cyan); letter-spacing: 5px; text-transform: uppercase; margin-bottom: 15px;
+    filter: drop-shadow(0 0 8px rgba(6,182,212,0.3));
+}
+.loader-track { width: 100%; height: 3px; background: rgba(255,255,255,0.05); border-radius: 2px; overflow: hidden; margin-bottom: 10px; }
+.loader-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary-glow), var(--cyan)); box-shadow: 0 0 10px var(--cyan); }
+.loader-status { font-family: monospace; font-size: 11px; color: var(--text-secondary); letter-spacing: 1px; }
+
+/* Audio Activation Hint */
+.audio-hint {
+    margin-top: 20px; font-size: 11px; color: rgba(255,255,255,0.3); font-style: italic; letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   3. PRESENTATION ENGINE (Cinematic 3D Deck Architecture)
+   ========================================================================== */
+.presentation-container {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 680px;
+    margin: 24px;
+    padding: 50px;
+    position: relative;
+    background: radial-gradient(circle at center, #0a1124 0%, #030712 100%);
+    border-radius: 24px;
+    border: 1px solid rgba(129, 140, 248, 0.15);
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.8), inset 0 0 40px rgba(79, 70, 229, 0.05);
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+}
+
+.slide-track-bar {
+    position: absolute; top: 0; left: 0; width: 100%; height: 5px; background: rgba(255,255,255,0.01); border-radius: 24px 24px 0 0; overflow: hidden;
+}
+.slide-track-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--primary-light)); transition: width 0.5s cubic-bezier(0.1, 0.9, 0.2, 1); }
+
+/* Master Cinematic 3D Deck Flip Animation */
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    will-change: transform, filter, opacity;
+}
+
+.slide.active { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    flex-grow: 1;
+    animation: deckFlipIn 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes deckFlipIn {
+    0% { 
+        opacity: 0; 
+        transform: rotateX(-30deg) translateZ(-200px) translateY(50px); 
+        filter: blur(12px) brightness(0.3); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: rotateX(0deg) translateZ(0) translateY(0); 
+        filter: blur(0) brightness(1); 
+    }
+}
+
+/* Typography Matrix (Perfect Clearance of Asterisks) */
+h1 { font-family: 'Poppins', sans-serif; font-size: 64px; font-weight: 800; line-height: 1.15; letter-spacing: -2px; }
+.slide-title { font-family: 'Poppins', sans-serif; font-size: 32px; font-weight: 700; border-left: 6px solid var(--accent); padding-left: 18px; text-transform: uppercase; color: #fff; margin-bottom: 30px; letter-spacing: 0.5px; }
+h3 { font-family: 'Poppins', sans-serif; font-size: 22px; color: var(--cyan); margin-bottom: 12px; font-weight: 600; }
+p, li { font-size: 16.5px; line-height: 1.7; color: #e2e8f0; text-align: justify; }
+.highlight { color: var(--accent); font-weight: 600; }
+
+/* Grid Layout Framework */
+.grid-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; width: 100%; }
+.grid-layout.reverse { grid-template-columns: 0.9fr 1.1fr; }
+.full-width-center { width: 100%; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+/* Cards & Geometry */
+.glass-card {
+    background: var(--glass-core); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border); border-radius: 16px; padding: 32px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+.graphic-frame {
+    border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); height: 340px; width: 100%;
+    background: radial-gradient(circle at center, #0d1326 0%, #020617 100%);
+    display: flex; justify-content: center; align-items: center; position: relative; overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+.graphic-frame svg { width: 180px; height: 180px; transition: transform 0.4s ease; }
+.graphic-frame:hover svg { transform: scale(1.04); }
+
+/* SVG Dynamic Vector Loop Core */
+.svg-pulse-node { animation: svgPulse 2.5s ease-in-out infinite; }
+.svg-rotate-core { transform-origin: center; animation: svgRotate 25s linear infinite; }
+.svg-dash-flow { stroke-dasharray: 6, 4; animation: svgDash 1s linear infinite; }
+
+@keyframes svgPulse { 0%, 100% { opacity: 0.7; filter: brightness(0.9); } 50% { opacity: 1; filter: brightness(1.2) drop-shadow(0 0 8px var(--cyan)); } }
+@keyframes svgRotate { to { transform: rotate(360deg); } }
+@keyframes svgDash { to { stroke-dashoffset: -10; } }
+
+.laser-line { position: absolute; left: 0; width: 100%; height: 2px; background: var(--cyan); box-shadow: 0 0 8px var(--cyan); opacity: 0; pointer-events: none; }
+.graphic-frame:hover .laser-line { opacity: 0.6; animation: laserMovement 2.5s linear infinite; }
+@keyframes laserMovement { 0% { top: 0%; } 50% { top: 100%; } 100% { top: 0%; } }
+
+/* ==========================================================================
+   4. NAVIGATION CONTROLS & ACCESSIBILITY FIXES
+   ========================================================================== */
+.navigation-footer {
+    display: flex; justify-content: space-between; align-items: center; margin-top: 35px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); z-index: 10;
+}
+.nav-btn {
+    padding: 12px 24px; background: rgba(255,255,255,0.02); border: 1px solid var(--glass-border);
+    border-radius: 8px; color: #fff; cursor: pointer; font-family: 'Poppins', sans-serif; font-size: 14px;
+    font-weight: 600; display: flex; align-items: center; gap: 10px; transition: all 0.2s ease;
+}
+.nav-btn:hover, .nav-btn:focus-visible { 
+    background: var(--primary-glow); 
+    border-color: var(--primary-light); 
+    box-shadow: 0 0 15px rgba(79,70,229,0.4);
+    outline: none;
+}
+.slide-indicator { font-family: monospace; font-size: 14px; color: var(--text-secondary); letter-spacing: 1px; }
+
+/* Interactive Gamification Element */
+.quiz-container { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.quiz-option {
+    padding: 16px 20px; background: rgba(255,255,255,0.01); border: 1px solid var(--glass-border);
+    border-radius: 10px; cursor: pointer; text-align: left; color: #e2e8f0; font-size: 15.5px;
+    display: flex; align-items: center; gap: 12px; transition: all 0.2s ease; width: 100%;
+}
+.quiz-option:hover, .quiz-option:focus-visible { 
+    background: rgba(79, 70, 229, 0.1); 
+    border-color: var(--primary-light); 
+    transform: translateX(3px); 
+    color: #fff;
+    outline: none;
+}
+.quiz-option.correct { background: rgba(16, 185, 129, 0.15) !important; border-color: #10b981 !important; color: #fff; font-weight: 600; }
+.quiz-option.wrong { background: rgba(239, 68, 68, 0.15) !important; border-color: #ef4444 !important; color: #fff; }
+
+/* Micro Metrics Graphics */
+.metric-box { background: rgba(0, 0, 0, 0.4); border-radius: 6px; height: 26px; overflow: hidden; margin-bottom: 16px; border: 1px solid var(--glass-border); }
+.metric-fill { height: 100%; background: linear-gradient(90deg, var(--primary-glow), var(--cyan)); width: 0%; transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.2s; }
+.active .w-90 { width: 90%; }
+.active .w-75 { width: 75%; }
+
+/* Roadmap Node Graph */
+.roadmap-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; position: relative; margin-top: 25px; width: 100%; }
+.roadmap-line { position: absolute; top: 10px; left: 0; width: 100%; height: 2px; background: rgba(255,255,255,0.06); z-index: 1; }
+.roadmap-node { text-align: center; position: relative; z-index: 2; }
+.roadmap-circle { width: 20px; height: 20px; background: var(--accent); border: 4px solid #060b18; border-radius: 50%; margin: 0 auto 12px; box-shadow: 0 0 10px var(--accent); }
+
+/* Responsive Viewport Optimization & Zoom Clearance */
+@media(max-width: 992px) {
+    .grid-layout, .grid-layout.reverse { grid-template-columns: 1fr; gap: 30px; }
+    .graphic-frame { height: 260px; }
+    .presentation-container { padding: 35px 25px; min-height: auto; }
+    h1 { font-size: 44px; }
+}
+    </style>
+</head>
+<body>
+
+<div id="cyberLoader" role="status" aria-live="polite">
+    <div class="loader-content">
+        <div class="loader-text">Loading Neural Core</div>
+        <div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div>
+        <div class="loader-status" id="loaderStatus">0%</div>
+        <div class="audio-hint">Audio System Synchronized</div>
+    </div>
+</div>
+
+<canvas id="neuralCanvas"></canvas>
+<div class="ambience-aura"></div>
+
+<div class="presentation-container" role="main">
+    <div class="slide-track-bar"><div class="slide-track-fill" id="slideProgress" aria-hidden="true"></div></div>
+
+    <div class="slide active">
+        <div class="full-width-center">
+            <p style="letter-spacing: 10px; color: var(--cyan); font-weight: 700; margin-bottom: 15px; text-transform: uppercase; font-size: 13px;">Masa Depan Kognisi Digital</p>
+            <h1 style="text-align: center;">INSPIRASI &<br><span style="background: linear-gradient(90deg, #6366f1, #fbbf24, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 0 20px rgba(99,102,241,0.2));">MAHAKARYA AI</span></h1>
+            <div style="width: 100px; height: 2px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); margin: 30px 0;"></div>
+            <p style="font-size: 20px; font-weight: 300; color: #cbd5e1; text-align: center;">Menelusuri Arsitektur Matematika, Kronologi Sejarah, dan Evolusi Kecerdasan Buatan</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">Definisi Otentik Komputasi Cerdas</h2>
+        <div class="grid-layout">
+            <div class="glass-card">
+                <h3>Sistem Adaptif Non-Linear</h3>
+                <p>Artificial Intelligence (AI) bukan sekadar otomasi berbasis aturan linier statis. AI merupakan rekayasa algoritma sistematis untuk memetakan kapasitas kognitif manusia ke dalam struktur arsitektur komputer silikon. Sistem ini didesain otonom untuk mengeksekusi tiga pilar kecerdasan dasar: <span class="highlight">Akuisisi Data Eksperimental (Learning)</span>, <span class="highlight">Penalaran Logis Kontekstual (Reasoning)</span>, dan <span class="highlight">Metode Optimasi Parameter Mandiri (Self-Correction)</span>.</p>
+            </div>
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="75" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="6 4" class="svg-rotate-core" opacity="0.3"/>
+                    <path d="M60 100Q80 50 100 100T140 100" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" class="svg-dash-flow"/>
+                    <path d="M60 100Q80 150 100 100T140 100" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" class="svg-dash-flow"/>
+                    <circle cx="60" cy="100" r="5" fill="#06b6d4" class="svg-pulse-node"/>
+                    <circle cx="100" cy="100" r="9" fill="#f59e0b" class="svg-pulse-node"/>
+                    <circle cx="140" cy="100" r="5" fill="#818cf8" class="svg-pulse-node"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">1950: Fondasi Teoretis Alan Turing</h2>
+        <div class="grid-layout reverse">
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="45" y="60" width="110" height="80" rx="8" stroke="#818cf8" stroke-width="2.5"/>
+                    <rect x="55" y="70" width="90" height="45" rx="4" fill="rgba(6, 182, 212, 0.05)" stroke="#06b6d4" stroke-width="2"/>
+                    <path d="M70 150H130M100 140V150" stroke="#818cf8" stroke-width="3"/>
+                    <path d="M65 80H110M65 92H125M65 104H85" stroke="#f8fafc" stroke-width="2" opacity="0.6" class="svg-dash-flow"/>
+                </svg>
+            </div>
+            <div class="glass-card">
+                <h3>Imitation Game & Batasan Mesin</h3>
+                <p>Matematikawan legendaris Inggris, <span class="highlight">Alan Turing</span>, mempublikasikan makalah monumentalnya *"Computing Machinery and Intelligence"* yang meletakkan batu pertama filosofi kecerdasan buatan. Lewat <span class="highlight">Turing Test</span>, ia merumuskan parameter operasional: sebuah sistem komputer layak disebut "cerdas" apabila respon tekstualnya dalam sebuah dialog interaktif tidak lagi dapat dibedakan dari respon manusia tulen.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">1956: Kelahiran Istilah Resmi AI</h2>
+        <div class="grid-layout">
+            <div class="glass-card">
+                <h3>Dartmouth Summer Workshop</h3>
+                <p>Nomenklatur formal <span class="highlight">"Artificial Intelligence"</span> resmi lahir atas inisiasi ilmuwan komputer <span class="highlight">John McCarthy</span> dalam proposal riset musim panas bersejarah di Dartmouth College. Pertemuan intensif para pemikir komputer orisinal ini berhasil mengukuhkan AI sebagai disiplin ilmu sains mandiri dan menyusun peta jalan riset komputasi jangka panjang dunia.</p>
+            </div>
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g class="svg-rotate-core">
+                        <line x1="60" y1="60" x2="140" y2="140" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+                        <line x1="140" y1="60" x2="60" y2="140" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+                        <circle cx="60" cy="60" r="7" fill="#4f46e5" stroke="#818cf8" stroke-width="1"/>
+                        <circle cx="140" cy="60" r="7" fill="#06b6d4" stroke="#e0f2fe" stroke-width="1"/>
+                        <circle cx="60" cy="140" r="7" fill="#06b6d4" stroke="#e0f2fe" stroke-width="1"/>
+                        <circle cx="140" cy="140" r="7" fill="#4f46e5" stroke="#818cf8" stroke-width="1"/>
+                    </g>
+                    <circle cx="100" cy="100" r="10" fill="#f59e0b" class="svg-pulse-node"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">1966: Pengolahan Bahasa Alami Perdana</h2>
+        <div class="grid-layout reverse">
+            <div class="glass-card" style="background: #020617; font-family: monospace; border-color: rgba(6,182,212,0.2); box-shadow: 0 0 25px rgba(6,182,212,0.05); padding: 25px;">
+                <p style="color: var(--cyan); font-size: 15px;">ELIZA: Ceritakan kendala emosional Anda hari ini.</p>
+                <p style="color: #fff; font-size: 15px; padding-left: 15px; margin: 15px 0; border-left: 3px solid var(--primary-light);">USER: Saya merasa sistem komputasi terlalu kaku.</p>
+                <p style="color: var(--cyan); font-size: 15px;">ELIZA: Mengapa Anda berasumsi demikian?</p>
+            </div>
+            <div class="glass-card">
+                <h3>Sistem Simulasi Percakapan: ELIZA</h3>
+                <p>Profesor MIT, Joseph Weizenbaum, berhasil merancang program <span class="highlight">ELIZA</span>, yang tercatat sebagai tonggak awal aplikasi pemrosesan bahasa alami (NLP). Bertindak layaknya psikolog eksistensial, ELIZA membuktikan bahwa instruksi pencocokan pola kata kunci terstruktur (pattern matching) mampu menciptakan ilusi interaksi percakapan yang dinamis bagi manusia.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="full-width-center" style="max-width: 800px; margin: 0 auto;">
+            <div class="glass-card" style="width: 100%; text-align: center; border-color: rgba(99,102,241,0.25);">
+                <h2 style="color: var(--cyan); margin-bottom: 20px; font-family: 'Poppins'; font-weight:800; font-size: 24px; letter-spacing: 1px;">EVALUASI INTERAKTIF #01</h2>
+                <p style="font-size: 19px; margin-bottom: 25px; text-align: center; color: #fff;">Siapa ilmuwan akademis yang secara resmi menginisiasi penamaan istilah "Artificial Intelligence" pada konferensi riset tahun 1956?</p>
+                <div class="quiz-container" role="group" aria-label="Pilihan Jawaban Kuis 1">
+                    <button class="quiz-option" onclick="checkQuiz(this, false, 1)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>A. Alan Turing</span></button>
+                    <button class="quiz-option" onclick="checkQuiz(this, true, 1)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>B. John McCarthy</span></button>
+                    <button class="quiz-option" onclick="checkQuiz(this, false, 1)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>C. Joseph Weizenbaum</span></button>
+                </div>
+                <p id="feedback-1" style="margin-top: 20px; font-weight: 500; min-height: 24px; font-size: 16px; text-align: center;" aria-live="polite"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="full-width-center" style="max-width: 850px; margin: 0 auto;">
+            <div style="font-size: 60px; color: #f87171; margin-bottom: 20px; filter: drop-shadow(0 0 12px rgba(248,113,113,0.25));" aria-hidden="true"><i class="fa-solid fa-snowflake"></i></div>
+            <h1 style="text-align: center;">Era "AI Winter"<br><span style="color: #f87171; font-size: 40px; font-weight: 700;">Stagnasi Pendanaan Global (1974 - 1980an)</span></h1>
+            <div style="width: 80px; height: 2px; background: #f87171; margin: 25px 0;"></div>
+            <p style="font-size: 19px; color: var(--text-secondary); text-align: center; line-height: 1.75;">Fase kemunduran krusial dalam lini masa kecerdasan buatan. Terjadi akibat ekspektasi komersial berlebih (hype) yang tidak diimbangi oleh ketersediaan kapasitas memori logistik serta laju kecepatan pemrosesan data (hardware processing bandwidth) pada era tersebut, memicu penarikan modal investasi secara massal.</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">1997: Kemenangan Komputasi Analitikal</h2>
+        <div class="grid-layout">
+            <div class="glass-card">
+                <h3>IBM Deep Blue Supercomputer</h3>
+                <p>Lompatan kemampuan komputasi dunia terbukti secara empiris saat superkomputer <span class="highlight">Deep Blue</span> rancangan IBM menumbangkan Garry Kasparov, Juara Dunia Catur legendaris, dalam laga 6 babak yang dipantau ketat secara global. Peristiwa historis ini membuktikan keunggulan pemrosesan data paralel berskala masif serta optimasi algoritma penelusuran pohon keputusan (brute-force tree search).</p>
+            </div>
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="40" y="40" width="120" height="120" fill="rgba(255,255,255,0.01)" stroke="#4f46e5" stroke-width="2"/>
+                    <path d="M70 40V160M100 40V160M130 40V160M40 70H160M40 100H160M40 130H160" stroke="rgba(129, 140, 248, 0.12)" stroke-width="1"/>
+                    <path d="M100 55L88 85H112L100 55Z" fill="#06b6d4" class="svg-pulse-node"/>
+                    <circle cx="100" cy="115" r="10" fill="#f59e0b" class="svg-pulse-node"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">2012: Kebangkitan Jaringan Saraf Dalam</h2>
+        <div class="grid-layout reverse">
+            <div class="full-width-center">
+                <div style="font-size: 100px; font-weight: 800; color: var(--primary-light); line-height: 1; font-family: 'Poppins'; text-shadow: 0 0 35px rgba(129,140,248,0.25);">GPU</div>
+                <p style="font-size: 18px; color: var(--accent); font-weight: 700; margin-top: 10px; letter-spacing: 3px;">DEEP NEURAL NETWORKS</p>
+            </div>
+            <div class="glass-card">
+                <h3>Ekstraksi Fitur Berjenjang Otonom</h3>
+                <p>Pemanfaatan arsitektur kartu grafis (GPU) performa tinggi berhasil memecahkan batasan komputasi masa lalu dan memicu fajar <span class="highlight">Deep Learning</span>. Ditandai dengan kemenangan mutlak model AlexNet pada klasifikasi ImageNet, industri komputasi bergeser dari rekayasa fitur manual ke pelonggaran jaringan saraf berlapis majemuk (multilayer neural networks) yang mampu mengekstrak representasi data mentah secara mandiri lewat Big Data.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">2017: Arsitektur Transformer & Era LLM</h2>
+        <div class="grid-layout">
+            <div class="glass-card">
+                <h3>Mekanisme Paralisasi Self-Attention</h3>
+                <p>Para ilmuwan Google merilis karya ilmiah monumental *"Attention Is All You Need"*, memperkenalkan fondasi arsitektur <span class="highlight">Transformer</span>. Inovasi revolusioner ini mengeliminasi ketergantungan sekuensial rekurens masa lalu, memungkinkan komputer memproses tumpukan korpus teks berskala raksasa secara paralel, mempertahankan keutuhan konteks kalimat panjang, dan melahirkan dasar bagi Large Language Models modern.</p>
+            </div>
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="32" stroke="#06b6d4" stroke-width="2" stroke-dasharray="6 4" class="svg-rotate-core"/>
+                    <circle cx="100" cy="100" r="60" stroke="#4f46e5" stroke-width="1.5" opacity="0.3"/>
+                    <circle cx="68" cy="68" r="4" fill="#818cf8"/>
+                    <circle cx="132" cy="132" r="4" fill="#818cf8"/>
+                    <circle cx="100" cy="100" r="10" fill="#6366f1" class="svg-pulse-node"/>
+                    <path d="M68 68L100 100L132 132" stroke="#f59e0b" stroke-width="1.5" class="svg-dash-flow"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="full-width-center" style="max-width: 800px; margin: 0 auto;">
+            <div class="glass-card" style="width: 100%; text-align: center; border-color: rgba(99,102,241,0.25);">
+                <h2 style="color: var(--cyan); margin-bottom: 20px; font-family: 'Poppins'; font-weight:800; font-size: 24px; letter-spacing: 1px;">EVALUASI INTERAKTIF #02</h2>
+                <p style="font-size: 19px; margin-bottom: 25px; text-align: center; color: #fff;">Arsitektur jaringan saraf apa yang pertama kali diperkenalkan tahun 2017 dan menjadi fondasi utama seluruh teknologi Large Language Models (LLM) hari ini?</p>
+                <div class="quiz-container" role="group" aria-label="Pilihan Jawaban Kuis 2">
+                    <button class="quiz-option" onclick="checkQuiz(this, true, 2)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>A. Transformer Architecture</span></button>
+                    <button class="quiz-option" onclick="checkQuiz(this, false, 2)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>B. Rule-Based Expert System</span></button>
+                    <button class="quiz-option" onclick="checkQuiz(this, false, 2)"><i class="fa-regular fa-circle" aria-hidden="true"></i> <span>C. Recurrent Neural Network</span></button>
+                </div>
+                <p id="feedback-2" style="margin-top: 20px; font-weight: 500; min-height: 24px; font-size: 16px; text-align: center;" aria-live="polite"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">Masa Kini: Gelombang Generative AI Multimodal</h2>
+        <div class="grid-layout">
+            <div>
+                <h3>Sintesis dan Otonomi Kreatif</h3>
+                <p style="margin-bottom: 20px;">Kecerdasan Buatan bertransformasi dari sekadar alat analisis data pasif menjadi entitas pencipta aktif. Model mutakhir kini mampu melakukan penalaran logis tingkat lanjut, mensintesis kode pemrograman fungsional, memproduksi aset visual fotorealistis secara instan, serta memproses interaksi data dalam ekosistem multimodal otonom.</p>
+                
+                <p style="font-size: 12px; font-weight: 600; margin-bottom: 5px; color: var(--text-secondary);">Tingkat Adopsi dalam Industri Rekayasa Perangkat Lunak</p>
+                <div class="metric-box" role="img" aria-label="Grafik tingkat adopsi dalam industri rekayasa perangkat lunak: 90%"><div class="metric-fill w-90"></div></div>
+                
+                <p style="font-size: 12px; font-weight: 600; margin-bottom: 5px; color: var(--text-secondary);">Akselerasi Otomasi Efisiensi Alur Kerja Kreatif</p>
+                <div class="metric-box" role="img" aria-label="Grafik akselerasi otomasi efisiensi alur kerja kreatif: 75%"><div class="metric-fill w-75"></div></div>
+            </div>
+            <div class="graphic-frame" aria-hidden="true">
+                <div class="laser-line"></div>
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="50" width="60" height="60" rx="8" fill="rgba(79, 70, 229, 0.08)" stroke="#4f46e5" stroke-width="2"/>
+                    <rect x="90" y="90" width="60" height="60" rx="8" fill="rgba(6, 182, 212, 0.08)" stroke="#06b6d4" stroke-width="2" class="svg-pulse-node"/>
+                    <circle cx="115" cy="75" r="14" fill="#f59e0b" class="svg-pulse-node" opacity="0.6"/>
+                    <path d="M60 140L140 60" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="4 4" class="svg-dash-flow"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <h2 class="slide-title">Menuju Masa Depan: Peta Jalan Kognisi AGI</h2>
+        <div class="full-width-center" style="flex-grow: 1; justify-content: space-between;">
+            <div class="roadmap-row" role="img" aria-label="Alur Peta Jalan Kecerdasan Buatan dari Narrow AI ke Super AI">
+                <div class="roadmap-line"></div>
+                <div class="roadmap-node">
+                    <div class="roadmap-circle"></div>
+                    <h3 style="font-size:16px; margin-bottom: 4px;">Narrow AI</h3>
+                    <p style="font-size: 12.5px; text-align: center; color: var(--text-secondary);">Spesialisasi tugas tunggal terisolasi.</p>
+                </div>
+                <div class="roadmap-node">
+                    <div class="roadmap-circle"></div>
+                    <h3 style="font-size:16px; margin-bottom: 4px;">Agentic AI</h3>
+                    <p style="font-size: 12.5px; text-align: center; color: var(--text-secondary);">Sistem mandiri pembuat rantai keputusan.</p>
+                </div>
+                <div class="roadmap-node">
+                    <div class="roadmap-circle" style="background: var(--cyan); box-shadow: 0 0 10px var(--cyan);"></div>
+                    <h3 style="font-size:16px; margin-bottom: 4px;">AGI</h3>
+                    <p style="font-size: 12.5px; text-align: center; color: var(--text-secondary);">Kapasitas fleksibilitas kognitif setara manusia.</p>
+                </div>
+                <div class="roadmap-node">
+                    <div class="roadmap-circle" style="background: rgba(255,255,255,0.1); box-shadow: none;"></div>
+                    <h3 style="font-size:16px; margin-bottom: 4px;">ASI</h3>
+                    <p style="font-size: 12.5px; text-align: center; color: var(--text-secondary);">Supremasi kecerdasan super tak terbatas.</p>
+                </div>
+            </div>
+            
+            <div class="glass-card" style="border-left: 5px solid var(--accent); background: rgba(245, 158, 11, 0.02); padding: 20px; width: 100%; margin-top: 20px;">
+                <p style="font-size:15.5px; color: #e2e8f0; line-height: 1.65; text-align: justify;">Konklusi Executive: Evolusi Kecerdasan Buatan pada hakikatnya bukan dirancang untuk mereduksi eksistensi kemanusiaan kita, melainkan bertindak sebagai instrumen penguat kognisi terbesar sepanjang sejarah peradaban guna membantu memecahkan tantangan sains terdalam.</p>
+            </div>
+
+            <div style="margin-top: 25px; text-align: center; width: 100%;">
+                <h3 style="font-size: 24px; font-weight: 800; background: linear-gradient(90deg, var(--cyan), #818cf8, var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 2px; letter-spacing: 3px; filter: drop-shadow(0 0 12px rgba(6,182,212,0.2));">TERIMA KASIH</h3>
+                <p style="font-size: 14px; text-align: center; color: var(--text-secondary); font-style: italic;">"Masa depan tidak diramalkan secara pasif, melainkan dirancang secara aktif."</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="navigation-footer">
+        <button class="nav-btn" onclick="changeSlide(-1)" aria-label="Kembali ke slide sebelumnya"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Kembali</button>
+        <div class="slide-indicator" id="slideStatusIndicator" aria-live="polite">01 / 00</div>
+        <button class="nav-btn" onclick="changeSlide(1)" aria-label="Lanjut ke slide berikutnya">Lanjut <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<script>
+    const slides = document.querySelectorAll('.slide');
+    const progressBar = document.getElementById('slideProgress');
+    const indicatorText = document.getElementById('slideStatusIndicator');
+    let currentSlideIndex = 0;
+
+    // ==========================================================================
+    // AUDIO ENGINE (Web Audio API Synthesizer - 100% Standalone SFX Engine)
+    // ==========================================================================
+    let audioCtx = null;
+
+    function initAudio() {
+        if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+    }
+
+    function playCyberSound(type) {
+        initAudio();
+        if (!audioCtx) return;
+
+        let osc = audioCtx.createOscillator();
+        let gainNode = audioCtx.createGain();
+        osc.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+
+        const now = audioCtx.currentTime;
+
+        if (type === 'slide') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(800, now);
+            osc.frequency.exponentialRampToValueAtTime(150, now + 0.12);
+            gainNode.gain.setValueAtTime(0.15, now);
+            gainNode.gain.linearRampToValueAtTime(0.001, now + 0.12);
+            osc.start(now);
+            osc.stop(now + 0.12);
+        } else if (type === 'correct') {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(523.25, now); 
+            osc.frequency.setValueAtTime(659.25, now + 0.08); 
+            osc.frequency.setValueAtTime(783.99, now + 0.16); 
+            gainNode.gain.setValueAtTime(0.2, now);
+            gainNode.gain.linearRampToValueAtTime(0.001, now + 0.35);
+            osc.start(now);
+            osc.stop(now + 0.35);
+        } else if (type === 'wrong') {
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(140, now);
+            osc.frequency.linearRampToValueAtTime(90, now + 0.25);
+            gainNode.gain.setValueAtTime(0.18, now);
+            gainNode.gain.linearRampToValueAtTime(0.001, now + 0.25);
+            osc.start(now);
+            osc.stop(now + 0.25);
+        }
+    }
+
+    // ==========================================================================
+    // 1. CHRONO SEQUENTIAL CYBER LOADER SYSTEM
+    // ==========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+        const fillBar = document.getElementById('loaderFill');
+        const statusVal = document.getElementById('loaderStatus');
+        const mainScreen = document.getElementById('cyberLoader');
+        let percentage = 0;
+
+        const bootSequence = setInterval(() => {
+            percentage += Math.floor(Math.random() * 12) + 5;
+            if (percentage >= 100) {
+                percentage = 100;
+                clearInterval(bootSequence);
+                fillBar.style.width = '100%';
+                statusVal.innerText = 'Neural System Engaged: 100%';
+                
+                setTimeout(() => {
+                    mainScreen.style.opacity = '0';
+                    setTimeout(() => { mainScreen.style.visibility = 'hidden'; }, 600);
+                }, 300);
+            } else {
+                fillBar.style.width = percentage + '%';
+                statusVal.innerText = percentage + '%';
+            }
+        }, 40);
+    });
+
+    // ==========================================================================
+    // 2. STABLE NEURAL CANVAS GRAPH (IMMUNE TO RESIZE JITTER)
+    // ==========================================================================
+    const bgCanvas = document.getElementById('neuralCanvas');
+    const ctx = bgCanvas.getContext('2d');
+    let nodes = [];
+    let pointer = { x: null, y: null, scope: 150 };
+
+    function adjustCanvasDimensions() {
+        bgCanvas.width = window.innerWidth;
+        bgCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', () => {
+        adjustCanvasDimensions();
+        createNetwork();
+    });
+    adjustCanvasDimensions();
+
+    window.addEventListener('mousemove', (e) => { pointer.x = e.clientX; pointer.y = e.clientY; });
+    window.addEventListener('mouseleave', () => { pointer.x = null; pointer.y = null; });
+
+    class Node {
+        constructor() {
+            this.x = Math.random() * window.innerWidth;
+            this.y = Math.random() * window.innerHeight;
+            this.mx = (Math.random() - 0.5) * 0.5;
+            this.my = (Math.random() - 0.5) * 0.5;
+            this.size = Math.random() * 1.5 + 1;
+        }
+        process() {
+            this.x += this.mx;
+            this.y += this.my;
+            if (this.x < 0 || this.x > window.innerWidth) this.mx *= -1;
+            if (this.y < 0 || this.y > window.innerHeight) this.my *= -1;
+
+            if (pointer.x !== null && pointer.y !== null) {
+                let distDeltaX = pointer.x - this.x;
+                let distDeltaY = pointer.y - this.y;
+                let range = Math.sqrt(distDeltaX * distDeltaX + distDeltaY * distDeltaY);
+                if (range < pointer.scope) {
+                    let pullingPower = (pointer.scope - range) / pointer.scope;
+                    this.x -= distDeltaX * pullingPower * 0.02;
+                    this.y -= distDeltaY * pullingPower * 0.02;
+                }
+            }
+        }
+        render() {
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(129, 140, 248, 0.35)';
+            ctx.fill();
+        }
+    }
+
+    function createNetwork() {
+        nodes = [];
+        const dynamicCount = Math.min(Math.floor((window.innerWidth * window.innerHeight) / 15000), 75);
+        for (let i = 0; i < dynamicCount; i++) nodes.push(new Node());
+    }
+    createNetwork();
+
+    function drawNetwork() {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        for (let i = 0; i < nodes.length; i++) {
+            nodes[i].process();
+            nodes[i].render();
+            for (let j = i + 1; j < nodes.length; j++) {
+                const dx = nodes[i].x - nodes[j].x;
+                const dy = nodes[i].y - nodes[j].y;
+                const separation = Math.sqrt(dx * dx + dy * dy);
+                if (separation < 120) {
+                    ctx.beginPath();
+                    ctx.moveTo(nodes[i].x, nodes[i].y);
+                    ctx.lineTo(nodes[j].x, nodes[j].y);
+                    ctx.strokeStyle = `rgba(6, 182, 212, ${0.12 * (1 - separation / 120)})`;
+                    ctx.lineWidth = 0.5;
+                    ctx.stroke();
+                }
+            }
+        }
+        requestAnimationFrame(drawNetwork);
+    }
+    drawNetwork();
+
+    // ==========================================================================
+    // 3. SECURE PRESENTATION NAVIGATION LOGIC (Anti-Flex Glitch)
+    // ==========================================================================
+    function changeSlide(step) {
+        initAudio(); 
+        playCyberSound('slide'); 
+        
+        slides[currentSlideIndex].classList.remove('active');
+        currentSlideIndex = (currentSlideIndex + step + slides.length) % slides.length;
+        slides[currentSlideIndex].classList.add('active');
+        refreshSlideMetrics();
+    }
+
+    function refreshSlideMetrics() {
+        if(progressBar && slides.length > 0) {
+            const calculatedProgress = ((currentSlideIndex + 1) / slides.length) * 100;
+            progressBar.style.width = `${calculatedProgress}%`;
+            
+            const currentString = String(currentSlideIndex + 1).padStart(2, '0');
+            const totalString = String(slides.length).padStart(2, '0');
+            indicatorText.innerText = `${currentString} / ${totalString}`;
+        }
+    }
+
+    function checkQuiz(buttonNode, isCorrect, sectionId) {
+        initAudio();
+        const feedbackContainer = document.getElementById(`feedback-${sectionId}`);
+        const optionGroup = buttonNode.parentElement.querySelectorAll('.quiz-option');
+        
+        optionGroup.forEach(item => {
+            item.classList.remove('correct', 'wrong');
+            const targetIcon = item.querySelector('i');
+            if(targetIcon) targetIcon.className = 'fa-regular fa-circle';
+        });
+
+        const activeIcon = buttonNode.querySelector('i');
+
+        if(isCorrect) {
+            playCyberSound('correct');
+            buttonNode.classList.add('correct');
+            if(activeIcon) activeIcon.className = 'fa-solid fa-circle-check';
+            feedbackContainer.innerText = "✓ Validasi Berhasil: Struktur ingatan kronologi sejarah Anda terbukti presisi.";
+            feedbackContainer.style.color = "#10b981";
+        } else {
+            playCyberSound('wrong');
+            buttonNode.classList.add('wrong');
+            if(activeIcon) activeIcon.className = 'fa-solid fa-circle-xmark';
+            feedbackContainer.innerText = "✗ Validasi Gagal: Silakan evaluasi kembali poin esensial pada slide analisis.";
+            feedbackContainer.style.color = "#ef4444";
+        }
+    }
+
+    window.addEventListener('keydown', (event) => {
+        if(event.key === 'ArrowRight' || event.key === ' ') {
+            event.preventDefault();
+            changeSlide(1);
+        } else if(event.key === 'ArrowLeft') {
+            event.preventDefault();
+            changeSlide(-1);
+        }
+    });
+
+    let xDown = null;
+    document.addEventListener('touchstart', (e) => { xDown = e.touches[0].clientX; }, {passive: true});
+    document.addEventListener('touchend', (e) => {
+        if (!xDown) return;
+        let xUp = e.changedTouches[0].clientX;
+        let xDiff = xDown - xUp;
+        if (Math.abs(xDiff) > 50) {
+            if (xDiff > 0) changeSlide(1);
+            else changeSlide(-1);
+        }
+        xDown = null;
+    }, {passive: true});
+
+    refreshSlideMetrics();
+</script>
+
+</body>
+</html>
